@@ -1,0 +1,38 @@
+{
+  "thai": {
+    "page": "https://unsplash.com/photos/here-is-a-caption-a-close-up-of-a-microphone-N6jxoR1PcbE",
+    "image": "https://images.unsplash.com/photo-1745848413113-4f39bdad5769?w=1536&h=1024&fit=crop&crop=entropy&fm=webp&q=86"
+  },
+  "fashion": {
+    "page": "https://unsplash.com/photos/sewing-machine-on-a-wooden-table-in-dim-light--zQKEuBy9xY",
+    "image": "https://images.unsplash.com/photo-1769192931725-9b709f14c5df?w=1536&h=1024&fit=crop&crop=entropy&fm=webp&q=86"
+  },
+  "avatar": {
+    "page": "https://unsplash.com/photos/gray-condenser-microphone-near-laptop-cVI8ViAhU04",
+    "image": "https://images.unsplash.com/photo-1544719576-904e2d01e057?w=1536&h=1024&fit=crop&crop=entropy&fm=webp&q=86"
+  },
+  "consult": {
+    "page": "https://unsplash.com/photos/skincare-products-and-a-book-on-a-marble-table-BYyIR25es48",
+    "image": "https://images.unsplash.com/photo-1779524477261-12141ccbd8d9?w=1536&h=1024&fit=crop&crop=entropy&fm=webp&q=86"
+  },
+  "quant": {
+    "page": "https://unsplash.com/photos/stock-market-candlestick-chart-on-dark-screen-fiXLQXAhCfk",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1536&h=1024&fit=crop&crop=entropy&fm=webp&q=86"
+  },
+  "zhige": {
+    "page": "https://unsplash.com/photos/a-dark-room-filled-with-lots-of-shelves-scKZFa9oW_Q",
+    "image": "https://images.unsplash.com/photo-1727199079123-ba845d5ab4f6?w=1536&h=1024&fit=crop&crop=entropy&fm=webp&q=86"
+  },
+  "finance": {
+    "page": "https://unsplash.com/photos/a-calculator-and-a-pen-sitting-on-top-of-a-piece-of-paper-Vs6ip7fsld8",
+    "image": "https://images.unsplash.com/photo-1648201637025-1c77b9be3013?w=1536&h=1024&fit=crop&crop=entropy&fm=webp&q=86"
+  },
+  "forex": {
+    "page": "https://unsplash.com/photos/a-computer-screen-with-a-bunch-of-numbers-on-it-hScr17JG74Q",
+    "image": "https://images.unsplash.com/photo-1639825988283-39e5408b75e8?w=1536&h=1024&fit=crop&crop=entropy&fm=webp&q=86"
+  },
+  "brand-visual": {
+    "page": "https://unsplash.com/photos/desk-with-tablet-lamp-and-drawing-supplies-VYIghaEtpVs",
+    "image": "https://images.unsplash.com/photo-1761746395513-05aa483cbd2b?w=1536&h=1024&fit=crop&crop=entropy&fm=webp&q=86"
+  }
+}
