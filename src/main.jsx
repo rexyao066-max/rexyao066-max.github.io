@@ -255,6 +255,17 @@ function App(){
       <div className="profileGrid">
         <p className="brush" data-reveal>洞察业务<br/>构建系统</p>
         <div className="profileCopy" data-reveal>
+          <div className="profileOpening">
+            <span>PROFILE HIGHLIGHTS</span>
+            <h3>20 年跨金融、品牌、电商与 AI 实战</h3>
+            <p>把商业洞察、品牌战略、电商增长、视觉创意与 AI 自动化，转化为可验证、可交付的业务结果。</p>
+            <div className="profileOpeningStats">
+              <Stat n="100" u="+" t="服务 TOP 级头部商家，提供品牌与增长战略咨询"/>
+              <Stat n="200" u="万" t="独立从 0 到 1 创立 OLOLA，首年销售额"/>
+              <Stat n="1.5" u="亿" t="主导自然之名品牌战略与增长项目，品牌同期年销售额"/>
+              <Stat n="60" u="亿+" t="主导松下电器年框战略咨询，客户同期年销售额"/>
+            </div>
+          </div>
           <p className="lead">我擅长从商业目标出发，识别高价值机会，并把模糊、复杂的问题拆成可验证、可交付的解决方案。</p>
           <p>面对品牌、内容、电商与 AI 应用场景，我会从用户、人群、平台机制和数据结果中定位关键矛盾，确定优先级，推动方案从判断、PoC 到上线复盘。</p>
           <p>我的复合优势是把商业洞察、问题攻坚、视觉创意与 AI 技术整合在同一套工作方式中：既能进入业务现场，也能搭建自动化流程、把控内容质量，并协调团队把结果稳定交付。</p>
@@ -265,7 +276,6 @@ function App(){
           </div>
         </div>
       </div>
-      <div className="stats" data-reveal><Stat n="100" u="+" t="TOP 级头部商家战略顾问"/><Stat n="200" u="万" t="OLOLA 从0到1，个人原创品牌首年销售额"/><Stat n="1.5" u="亿" t="自然之名 美妆TOP级别年销售额"/><Stat n="60" u="亿+" t="松下电器年框战略咨询年销售额"/></div>
     </Section>
 
     <Section id="abilities" no="02" kanji="能" en="ABILITIES" title="核心能力" purpose="六维核心优势：从商业洞察与问题攻坚，到视觉创意、AI 整合和团队交付">
